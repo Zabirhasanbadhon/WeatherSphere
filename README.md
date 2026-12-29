@@ -1,6 +1,6 @@
 <div align="center">
   
-# 🌦️ ZaBir WeatherSphere
+# 🌦️ WeatherSphere
   
 ### ✨ A Modern Glassmorphism Weather Dashboard
 
